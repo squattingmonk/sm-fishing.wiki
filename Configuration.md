@@ -27,7 +27,7 @@ You can add tackle to a fish's list using `AddFishTackle()` in the `OnFishingSet
 * **Return Value**: whether to add the tackle to the equipment slot.
 
 ### Example
-```c
+```c#
 int OnFishingTackleUsed(object oEquipment, object oTackle, string sSlot)
 {
     // Remove current tackle of the same type and give it back to the PC.
