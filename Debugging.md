@@ -2,14 +2,14 @@ If you attempt to make significant alterations to config functions, you will ine
 
 # Enabling Debug Mode
 To enable debug mode module-wide, call:
-```c
+```c#
 SetFishingDebugMode(TRUE);
 ```
 
 Debug functions will always print if debug mode is enabled module-wide. The OnFishingSetup() function is a great place to put this function.
 
 To enable debug mode on an object oObject, call:
-```c
+```c#
 SetFishingDebugMode(TRUE, oObject);
 ```
 
@@ -19,12 +19,12 @@ If you want to enable debugging on an item from the toolset rather than using a 
 
 # Disabling Debug Mode
 To disable debug mode module-wide, call:
-```c
+```c#
 SetFishingDebugMode(FALSE);
 ```
 
 To disable debugging on on object oObject, call:
-```c
+```c#
 SetFishingDebugMode(FALSE, oObject);
 ```
 
@@ -35,7 +35,7 @@ To send a message only if debug mode is enabled, simply call `FishingDebug("Your
 
 If creating your message requires code that does not need to be called if debug mode is not enabled, wrap it in the `GetFishingDebugMode()` function like so:
 
-```c
+```c#
 if (GetFishingDebugMode())
 {
     string sMessage = MyExpensiveFunction();
