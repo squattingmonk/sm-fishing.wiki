@@ -13,6 +13,8 @@ Tackle is a special type of equipment that is applied to fishing equipment but c
 
 Tackle fits into a defined slot on equipment. This allows you to specify which equipment can use which tackle. These slots may be required (i.e., the PC cannot fish with the equipment unless he has the necessary tackle slot filled) or optional.
 
+Only one type of tackle may occupy a slot at any time. The PC can see which tackle is in use on his equipment by examining it: the item's description will be updated whenever tackle is added or removed.
+
 ### Defining Tackle
 Tackle is defined using `SetIsFishingTackle()` in `fish_c_config.nss`. The first parameter is a CSV list of tackle types and the second is a slot the tackle will fit into; if the slot parameter is not specified, each tackle type will fit into a slot that matches its name.
 
